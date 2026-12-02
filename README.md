@@ -1,5 +1,6 @@
 # EX No.4.2. CUT SECTION OF SOLIDS
-## DATE:
+## DATE: 29 11 2026
+## NAME HARINI KARTHIKA N S
 
 ## AIM: 
 To create the solid model from given drawing and section the solid model
@@ -42,6 +43,9 @@ To create the solid model from given drawing and section the solid model
 ![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
 
 ## OUTPUT:
+<img width="1600" height="791" alt="WhatsApp Image 2026-12-02 at 11 37 35 PM" src="https://github.com/user-attachments/assets/08d3ec9a-ac68-4e6b-8965-8aaa803371cd" /><img width="733" height="527" alt="Screenshot 2026-12-02 234027" src="https://github.com/user-attachments/assets/0f191b0e-c496-44b7-b95e-610c635b0166" />
+
+
 
 
 ## RESULT:
